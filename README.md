@@ -1,5 +1,5 @@
 # AIML-ipynb
-# 📊 Algorithmic Foundations for AI & ML
+# Algorithmic Foundations for AI & ML
 
 Welcome to mi casa..! This Jupyter Notebook contains core implementations of fundamental searching, sorting, and data-manipulation algorithms built during my first year.
 
